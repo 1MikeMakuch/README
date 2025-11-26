@@ -28,3 +28,21 @@ I use shells (bash) a lot in my daily work flow for all kinds of things, includi
 
 * ~1997 cli_srv_speed_check https://github.com/1MikeMakuch/cli_srvr_speed_check
 Simple network throughput measurement from host to host. Written in C++, used to build on Unixes and Windows.
+
+| Component | Person-Days | Notes |
+|----------|----------|----------|
+| **Project Setup & Architecture** | 8 | Shared architecture from client app |
+| **Driver Authentication** | 10 | Phone auth, driver-specific flows |
+| **Online/Offline Toggle** | 10 | Status management, location tracking when online |
+| **Ride Request Handling** | 20 | Receive requests, accept/decline, timer |
+| **Navigation Integration** | 15 | Google/Apple Maps navigation, turn-by-turn |
+| **Trip Execution Flow** | 20 | Arrived, start trip, end trip, photo proof |
+| **Document Upload (KYC)** | 15 | Camera, upload, document types, status |
+| **Earnings & Balance** | 10 | Daily/weekly earnings, transaction list |
+| **Trip History** | 8 | Completed trips list |
+| **Profile & Settings** | 8 | Driver profile, vehicle info |
+| **Push Notifications** | 5 | Critical notifications |
+| **Bug Fixes & Refinement** | 15 | Testing, refinement |
+| **TOTAL Driver iOS MVP** | **145** | |
+
+
