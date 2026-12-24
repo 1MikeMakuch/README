@@ -1,30 +1,23 @@
 # My Repos
 
-All of my career work has been proprietary. You can see most of my contributions have been to private repos: https://github.com/1MikeMakuch
+Nearly all of my professional work over the past 40 years has been proprietary. The production systems I've designed and built for employers and clients generally aren't available as public source code. Most of my GitHub contributions are therefore in private repositories: [my GitHub profile](https://github.com/1MikeMakuch).
 
-But there are few things worth pointing out:
+The public repositories below are personal projects, utilities, and experiments. They aren't intended to represent the scale or complexity of my commercial work, but they do offer a look at some of the technologies I've used and how I approach software development.
 
-* 2024/02 node threads.js https://github.com/1MikeMakuch/threads.js
-Quick try out of new Nodejs worker_threads. Spins up threads to perform a cpu bound task, shows how increasing thread count improves performance, until it doesn't.
+- **2024/02 — [threads.js](https://github.com/1MikeMakuch/threads.js)** — An experiment with Node.js `worker_threads` for CPU-bound work. Demonstrates how increasing the thread count improves throughput up to a point, and why more threads aren't always better.
 
-* 2022/02 mqtt-load-test https://github.com/1MikeMakuch/mqtt-load-test
-This is a script for testing, experimenting with mqtt. It allows you to create many mqtt clients for subscribe and publish. It uses either the mqtt or aws mqtt client modules.
+- **2022/02 — [mqtt-load-test](https://github.com/1MikeMakuch/mqtt-load-test)** — A tool for testing and experimenting with MQTT. Creates multiple clients that publish and subscribe, using either the `mqtt` module or the AWS MQTT client library.
 
-* 2021/04 audioReview https://github.com/1MikeMakuch/audioReview
-This is a very simple Node/React/MySQL app. Allows users to listen to various digital audio files and make comments and likes and read the comments and likes by others. Shows my preference for clean and simple code.
+- **2021/04 — [audioReview](https://github.com/1MikeMakuch/audioReview)** — A straightforward Node.js, React, and MySQL application for listening to audio files and sharing comments and likes. An example of my preference for clean, simple code.
 
-* 2007 Backtest
-I don't have this code in Github because there is a commercial lib used. But I have screenshots and verbiage describing it here: https://1mikemakuch.com/Backtest
-It's written in C++/MFC.
+- **2007 — [Backtest]( https://1mikemakuch.com/trading-strategy-backtest/ )** — A C++/MFC application. The source isn't public because it uses a commercial library, but I've posted screenshots and a description of the project.
 
-* 2001 muzikbrowzer https://github.com/1MikeMakuch/muzikbrowzer https://Muzikbrowzer.com
-This is a Windows Desktop app I wrote in the early 2000s. Written in C++/MFC. At one time I had a few hundred users. I still use it. There are a couple of Youtubes.
+- **2001 — [muzikbrowzer](https://github.com/1MikeMakuch/muzikbrowzer)** — A Windows desktop application I developed in C++/MFC in the early 2000s. It had a few hundred users at one point, and I still use it today. More information is at [Muzikbrowzer.com](https://Muzikbrowzer.com), including a couple of YouTube videos.
 
-* ~2000 ntob - i.e. number to base https://github.com/1MikeMakuch/ntob Converts a number from one base to another.
-I coded in C/C++ for many years early in my career. This is a little utility I still use at least once a month.
+- **~2000 — [ntob](https://github.com/1MikeMakuch/ntob)** — A number-base conversion utility. I spent many years developing in C and C++, and I still use this utility at least once a month.
 
-* ~2000 commas https://github.com/1MikeMakuch/commas
-I use shells (bash) a lot in my daily work flow for all kinds of things, including use of multiple pipes and filters from one command to another. This little C program simply looks for numbers in stdin and inserts commas into stdout for readability.
+- **~2000 — [commas](https://github.com/1MikeMakuch/commas)** — A small C utility that reads numbers from standard input and writes them with comma separators to standard output. I use bash extensively, often chaining commands with pipes and filters; this is one of the tools that fits into that workflow.
 
-* ~1997 cli_srv_speed_check https://github.com/1MikeMakuch/cli_srvr_speed_check
-Simple network throughput measurement from host to host. Written in C++, used to build on Unixes and Windows.
+- **~1997 — [cli_srvr_speed_check](https://github.com/1MikeMakuch/cli_srvr_speed_check)** — A C++ utility for measuring network throughput between hosts, originally built for Unix and Windows.
+
+These are examples of things I've built outside my proprietary client work. For a more meaningful discussion of my professional experience, I'm happy to talk through the architecture, engineering decisions, tradeoffs, and production challenges of systems I've worked on, while respecting client confidentiality.
